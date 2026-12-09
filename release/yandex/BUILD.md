@@ -1,0 +1,2 @@
+# CORE BREAKER — Yandex Games
+Package index.html from this directory and relic-atlas.webp from repository root together at ZIP root. Do not include BUILD.md. SDK /sdk.js is provided by Yandex. Test in developer console before submission. Russian UI only; select Russian language and verify localization requirements. Rewarded ads only; payments and forced ads disabled. Verify Game Ready, pause/resume, reward callbacks, persistence, mobile and desktop. No QA bonuses in this build.
