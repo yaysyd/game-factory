@@ -1,0 +1,2 @@
+# CrazyGames release candidate
+Copy index.html and root relic-atlas.webp into ZIP root. Replace ../../relic-atlas.webp with relic-atlas.webp in packaged HTML. Verify SDK initialization, gameplay lifecycle, rewarded callbacks and device layout in developer portal preview. No payments or QA grants enabled. English only.
